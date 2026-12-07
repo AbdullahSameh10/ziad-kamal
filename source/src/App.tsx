@@ -209,7 +209,11 @@ function Hero(): JSX.Element {
         </div>
       </div>
       <div className="obj">
+        <div className="halo" aria-hidden="true" />
         <Aperture />
+        <div className="reflect" aria-hidden="true">
+          <Aperture />
+        </div>
         <div className="chip ch1">
           <s />
           14 blades &middot; pure SVG
